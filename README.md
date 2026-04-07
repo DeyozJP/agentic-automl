@@ -76,7 +76,7 @@ cd ML_AGENTS
 python -m vevn .mlagentsvenv 
 
 3. Activate virtual environment
-source .mlagentsvenv/bin/activate   # Linux/macOS
+source .mlagentsvenv/bin/activate   # Linux/macOS <br>
 .\\.mlagentsvenv\\Scripts\\activate # windows
 
 4. Install Dependencies:
