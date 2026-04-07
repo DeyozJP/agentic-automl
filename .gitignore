@@ -1,0 +1,5 @@
+*.ipynb
+.env
+.mlagentsvenv
+__pycache__/
+*.pyc   

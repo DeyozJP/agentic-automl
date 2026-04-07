@@ -1,0 +1,55 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	planner(planner)
+	Forecasting_Data_Analysis(Forecasting_Data_Analysis)
+	Data\20Analyst\20Agent(Data Analyst Agent)
+	Forecasting_Preparation_and_Training(Forecasting_Preparation_and_Training)
+	Forecasting_Model_Evaluation(Forecasting_Model_Evaluation)
+	Train_Best_Forecasting_Model(Train_Best_Forecasting_Model)
+	Data\20Analysis\20Tools(Data Analysis Tools)
+	Data\20Preprocessing\20Agent(Data Preprocessing Agent)
+	Correct\20Preprocessing\20Error(Correct Preprocessing Error)
+	Supervised(Supervised)
+	Data\20Validation(Data Validation)
+	Correct\20Validation\20Error(Correct Validation Error)
+	Train\20Models(Train Models)
+	Evaluate\20Models(Evaluate Models)
+	Tune\20Hyperparameters(Tune Hyperparameters)
+	Feature\20Engineering(Feature Engineering)
+	Other\20Strategy(Other Strategy)
+	Final\20Train\20Model(Final Train Model)
+	__end__([<p>__end__</p>]):::last
+	Correct\20Preprocessing\20Error --> Data\20Preprocessing\20Agent;
+	Correct\20Validation\20Error --> Data\20Validation;
+	Data\20Analysis\20Tools --> Data\20Analyst\20Agent;
+	Data\20Analyst\20Agent -. &nbsp;tools&nbsp; .-> Data\20Analysis\20Tools;
+	Data\20Analyst\20Agent -. &nbsp;__end__&nbsp; .-> Data\20Preprocessing\20Agent;
+	Data\20Preprocessing\20Agent -.-> Correct\20Preprocessing\20Error;
+	Data\20Preprocessing\20Agent -. &nbsp;supervised&nbsp; .-> Supervised;
+	Data\20Validation -. &nbsp;correct_error&nbsp; .-> Correct\20Validation\20Error;
+	Data\20Validation -. &nbsp;train_models&nbsp; .-> Train\20Models;
+	Evaluate\20Models -. &nbsp;feature_engineering&nbsp; .-> Feature\20Engineering;
+	Evaluate\20Models -. &nbsp;other_strategy&nbsp; .-> Other\20Strategy;
+	Evaluate\20Models -. &nbsp;hyperparameter_tuning&nbsp; .-> Tune\20Hyperparameters;
+	Forecasting_Data_Analysis --> Forecasting_Preparation_and_Training;
+	Forecasting_Model_Evaluation --> Train_Best_Forecasting_Model;
+	Forecasting_Preparation_and_Training --> Forecasting_Model_Evaluation;
+	Supervised --> Data\20Validation;
+	Train\20Models --> Evaluate\20Models;
+	Tune\20Hyperparameters --> Final\20Train\20Model;
+	__start__ --> planner;
+	planner -. &nbsp;data_analysis&nbsp; .-> Data\20Analyst\20Agent;
+	planner -. &nbsp;forecasting_data_analysis&nbsp; .-> Forecasting_Data_Analysis;
+	planner -. &nbsp;None&nbsp; .-> __end__;
+	Feature\20Engineering --> __end__;
+	Final\20Train\20Model --> __end__;
+	Other\20Strategy --> __end__;
+	Train_Best_Forecasting_Model --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
