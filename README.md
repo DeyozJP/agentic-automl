@@ -85,8 +85,8 @@ pip install -r requirements.txt
 
 #### Usage 
 Run the main.py file from the terminal or alternative method to run the main.py scripts, while running the path to the dataset (csv file) must be provided. 
-From terminal run like this     `python main.py <path to the dataset>
-The main.py file will run and it will ask to provide the instruction. Just write a prompt what you would like a agent to do. For exaple "Build a classification model to predict a customer churn'
+From terminal run like this     python main.py <path to the dataset>
+The main.py file will run and it will ask to provide the instruction. Just write a prompt what you would like a agent to do. For exaple "Build a classification model to predict a customer churn
 
 
 #### Future Enhancement
